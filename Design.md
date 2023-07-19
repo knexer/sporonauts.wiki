@@ -85,6 +85,7 @@ A small body that the player starts on.
 ### Special asteroid
 An asteroid that serves as the player's 'home base', which they discover near the starting asteroid
 * Has a unique research building; bring resources here to unlock stuff
+* Looks obviously different from the other asteroids, like wholly biological or technological (or both?)
 * Perhaps player can upgrade by bringing artifacts from the moons?
 * Bringing the artifact from the planet here is the win condition
 ## Moons
@@ -111,6 +112,7 @@ Very super giant
 * Has a bunch of fancy artifacts; bring one to the starting asteroid to win
 
 ## Buildings
+TBH this is unclear so far.
 * refineries and processors of various kinds?
 * ship factories?
 * Storages / logistics hubs?
