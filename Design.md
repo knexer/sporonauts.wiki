@@ -1,14 +1,13 @@
-# Sporonauts
 In Sporonauts, you explore and colonize a planetary system. You discover new resources and technologies, design and build ships, program them to fly on trade routes between bodies, and navigate gravity wells.
 
-## Overall arc/progression
+# Overall arc/progression
 - Progress by falling into deeper gravity wells - and then climbing back out.
 - In your immediate environment, bodies are very small, with very weak gravity; they are just asteroids. There might be a few asteroids with different resources on them.
 - There are some larger moons farther out, and farther still, a planet.
 
-Your ultimate goal is to retrieve something from the planet and bring it back up to space.
+Your ultimate goal is to retrieve an artifact from the planet and bring it back up to space.
 
-## Engines
+# Ship Modules
 ### Pop engine
 An instantaneous-impulse engine, inspired by Project Orion.
 * Highly versatile with different fuel types.
@@ -29,7 +28,15 @@ A well-rounded engine type, adaptable to any task.
 * Middle of the road on power and efficiency.
 * Medium cost, reusable.
 * Uses one fuel at a time, shorter duration.
+### Resource storage
+* Carry more stuff
+* But you're heavier, and also down a module slot
+* Can optionally be detached when empty
+### Grapple
+* Can attach to asteroids
+* Can reel you in, or just slingshot you around
 
+# Resources
 ## Fuel
 Fuel comes in different tiers, each with better energy density than the last.
 ### Tier 0: Plants (maybe wood?)
@@ -46,7 +53,7 @@ Fuel comes in different tiers, each with better energy density than the last.
 * Loop energy back onto itself
 * Produced at special facilities one a moon
 
-## Resources
+## Construction Resources
 Different resources types are needed for different structures and modules.
 ### Wood
 * Used for light-duty construction, sufficient for basic buildings and modules.
@@ -64,21 +71,24 @@ Different resources types are needed for different structures and modules.
 * Used in small quantities
 * Found rarely and only in deep gravity wells
 
-## Bodies
+# Map
+The map has four main bodies (a planet and three moons) with a collection of smaller asteroids scattered around.
+## Asteroids
+A collection of small bodies, varying in size but all smaller than the screen.
+* May have a resource deposit
+* May have a building slot
+* May just be barren (i.e. an obstacle)
 ### Starting asteroid
 A small body that the player starts on.
 * Has a wood deposit
-* Has a ship factory
+* Has a ship factory, already built; the player's ship comes from here.
 ### Special asteroid
 An asteroid that serves as the player's 'home base', which they discover near the starting asteroid
 * Has a unique research building; bring resources here to unlock stuff
 * Perhaps player can upgrade by bringing artifacts from the moons?
 * Bringing the artifact from the planet here is the win condition
-### Asteroids
-A collection of small bodies, varying in size but all smaller than the screen.
-* May have a resource deposit
-* May have a building slot
-* May just be barren (i.e. an obstacle)
+## Moons
+There are just three of these, in a very linear progression.
 ### Smol Moon
 Bigger than an asteroid, and almost impossible to escape with tier 0 fuel, but still only roughly the size of the screen.
 * Has multiple deposits of resources, including a bit of glowium and bone.
@@ -104,6 +114,7 @@ Very super giant
 * refineries and processors of various kinds?
 * ship factories?
 * Storages / logistics hubs?
+* Launchers to get a kick start with no engine/fuel?
 
 ## Technologies
 ### Research
