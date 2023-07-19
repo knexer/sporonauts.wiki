@@ -28,11 +28,11 @@ Different resources types are needed for different structures and modules.
 * Light
 * Used in large quantity
 * Found on many asteroids
-### Bone
+### Bone (optional)
 * Used for structural support of larger things.
 * Heavy
-* Used in small quantity for more advanced things
-* Found in small amounts on some asteroids
+* Used for more advanced things
+* Found on some asteroids
 
 # Map
 The map has one main body (a planet) with a collection of smaller asteroids scattered around.
